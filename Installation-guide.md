@@ -2,5 +2,5 @@
 * [[Mac OSX]]
 * [[Working with virtualenv]]
 * [[About flash uploads when working locally]]
-* [[ Making a postgresql database dump anonymous ]]
-* [[ South ]] 
+* [[Making a postgresql database dump anonymous]]
+* [[South]] 
