@@ -9,17 +9,20 @@
 ### Working with south:
 
 Adding a NEW application:
+
     ./manage.py startapp myAppName
     ./manage.py schemamigration myAppName --initial
     ./manage.py migrate myAppName
 
 Changing the Model of an existing application:
+
     # this tells south we changed a model in myAppName
     ./manage.py schemamigration myAppName --auto
     # make the actual change in the DB
     ./manage.py migrate myAppName
 
 After pulling changes:
+
     ./manage.py migrate
 
 ### Problems with django permissions and South
