@@ -16,45 +16,45 @@ You can select several moderation options for each sample:
 
 * OK
 
-**This will approve the sample, and send an approval email to the uploader.
+ * This will approve the sample, and send an approval email to the uploader.
 
 * OK, bad description
 
-** This will approve the sample with a "bad description" status, and send an approval email to the uploader notifying him about the bad description.
+ * This will approve the sample with a "bad description" status, and send an approval email to the uploader notifying him about the bad description.
 
 * Not OK:
 
-** Incompatible sound:...
+ * Incompatible sound:...
 
-*** This will delete the sample because freesound cannot read the file format, and send an email notice to the uploader.
+  * This will delete the sample because freesound cannot read the file format, and send an email notice to the uploader.
 
-** Possible illegal sample:...
+ * Possible illegal sample:...
 
-*** This will delete the sample because it may be a violation of copyright, and send an email notice to the uploader.
+  * This will delete the sample because it may be a violation of copyright, and send an email notice to the uploader.
 
-** Song instead of sample:...
+ * Song instead of sample:...
 
-*** This will delete the upload because it is a complete song, and send an email notice to the uploader.
+  * This will delete the upload because it is a complete song, and send an email notice to the uploader.
 
-** Wrong language: your sample...
+ * Wrong language: your sample...
 
-*** This will delete the sample because the description is in a language other than english, and send an email notice to the uploader.
+  * This will delete the sample because the description is in a language other than english, and send an email notice to the uploader.
 
 * just delete
 
-** This will delete the sample, and will not send an email notice to the uploader. For instance: blatant copyright violation like someone uploads a song by madonna.
+ * This will delete the sample, and will not send an email notice to the uploader. For instance: blatant copyright violation like someone uploads a song by madonna.
 
 * defer
 
-** This will move the sample from the moderation queue to the deferred list, where it may be moderated later. It will not send an email notice.
+ * This will move the sample from the moderation queue to the deferred list, where it may be moderated later. It will not send an email notice.
 
 * defer & mail bad description (using your email address)
 
-** This will move the sample to the deferred list and send an email to the uploader telling him that he needs to follow the enclosed link and improve his file descriptions before his samples are approved.
+ * This will move the sample to the deferred list and send an email to the uploader telling him that he needs to follow the enclosed link and improve his file descriptions before his samples are approved.
 
 * OK +whitelist user
 
-** This approves the sample and adds the user to the whitelist, meaning that his samples will never be on the moderation queue again and instead will appear directly on the site after being described. Use with extreme discretion! It's best to consult with Bram first.
+ * This approves the sample and adds the user to the whitelist, meaning that his samples will never be on the moderation queue again and instead will appear directly on the site after being described. Use with extreme discretion! It's best to consult with Bram first.
 
 ## The deferred list
 
