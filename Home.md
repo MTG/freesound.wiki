@@ -1,6 +1,3 @@
-[[ Installation guides and tips (outdated) ]]
-[[ Developing on Freesound (outdated) ]]
-[[ Moderation Interface ]]
-[[ Making a postgresql database dump anonymous ]]
-[[ South ]] 
-
+* [[ Installation guides and tips ]] (to be revised) 
+* [[ Developing on Freesound ]] (to be revised) 
+* [[ Moderation Interface ]]
