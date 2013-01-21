@@ -14,6 +14,13 @@
 * networkx 1.5 (c) 2010 NetworkX Developers. BSD "3-clause". networkx.lanl.gov
 * python-gearman 2.0.2 (c) 2010 Yelp. Apache License version 2. www.github.com/Yelp/python-gearman
 * recaptcha-client 1.0.6 (c) Mike Crawford. MIT "X11". pypi.python.org/pypi/recaptcha-client
+* south 0.7.3. http://south.readthedocs.org/en/latest
+* graypy (c) 2011 Sever Băneşiu. BSD "3-clause". https://github.com/severb/graypy
+* django-extensions 0.7.1 (c) 2007 Michael Trier. MIT License. http://packages.python.org/django-extensions
+* django-debug-toolbar 0.9.4 (c) Rob Hudson and individual contributors. BSD "3-clause".  https://github.com/django-debug-toolbar/django-debug-toolbar
+* gunicorn 0.13.4 (c) 2009-2012 Benoît Chesneau and Paul J. Davis. MIT License. http://gunicorn.org
+* akismet 0.2.0 (c) 2003-2008 Michael Foord and Nicola Larosa. BSD License. http://www.voidspace.org.uk/python/modules.shtml#akismet
+
 
 ### Javascript dependencies
 * jquery 1.5.2 (c) 2012 The jQuery Foundation. MIT ("Expat") or GPL2. www.jquery.com
