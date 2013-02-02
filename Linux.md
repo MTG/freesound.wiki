@@ -164,6 +164,8 @@ b. If you are working in an environment called freesound use:</ol></ol>
 </li>
 <li>Run syncdb<br>
 <pre class="western"><code class="western"><span style="font-family: Liberation Serif,serif;"><span style="font-style: normal;">python manage.py syncdb </span></span></code></pre>
+If you are installing from scratch, rather than migrating databases, you must instead run:
+<pre><code>python manage.py syncdb --all</code></pre>
 </li>
 <li>Please note, if you wish to maintain your db users independently of the unix system users you should modify the pg_ hba.conf file, which is found in /etc/postgresql/8.4/main on ubuntu 10.10. Change the following lines to use <em>md5</em> instead of <em>ident</em>:</li>
 <li>
