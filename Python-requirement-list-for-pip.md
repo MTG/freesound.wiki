@@ -1,6 +1,6 @@
 If you're using pip to install python packages you can try so use this list to install all required packages in one go:
 
-django==1.3.1
+django==1.3.1<br>
 BeautifulSoup>=3.1.0
 PyYAML>=3.05
 pycrypto==2.1.0
