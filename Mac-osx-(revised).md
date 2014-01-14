@@ -137,8 +137,8 @@
 	If you don't have a username in the SQL dump, then you will need to create one. 	You will need to do this at the website and not the console. To register you 	will to **replace** these two variables at the ``local_settings.py`` file:
 
 	```
-	RECAPTCHA_PRIVATE_KEY = '6Lcfy78SAAAAALsZzf60iS2ceYjMllIVgFO0JQc4'
-	RECAPTCHA_PUBLIC_KEY = '6Lcfy78SAAAAAMhQhiUYzIKM_2WBK4wNWAcWuT_-'
+	RECAPTCHA_PRIVATE_KEY = ''
+	RECAPTCHA_PUBLIC_KEY = ''
 	```
 	
 	You will then need to run an command line utility that will server as a fake smtp server to get the email confirmation link in the console.
