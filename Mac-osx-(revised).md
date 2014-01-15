@@ -1,7 +1,5 @@
 ## Freesound Installation Guide for Mac OSX
 
-## Freesound Installation Guide for Mac OSX
-
 ### 1. Getting the source code
 
 - Clone repository from GitHub.
@@ -50,9 +48,9 @@
 	pip install -r _docs/utilities/requirements.txt
 	```
 
-	If you have used ``brew`` to install python it will already have come with ``pip``.
+	If you have used ``brew`` to install python it will already have come with 	``pip``.
 	
-	You might run into some problems installing these dependencies. If that's the case it's probably because of the ``pil`` 	library. Make a copy of ``requirements.txt`` removing that line and install everything again. Check if your problem is the one discussed in this [StackOverflow 	thread](http://stackoverflow.com/questions/20325473/error-installing-python-image-library-using-pip-on-mac-os-x-10-9)
+	You might run into some problems installing these dependencies. If that's the 	case it's probably because of the ``pil`` 	library. Make a copy of 	``requirements.txt`` removing that line and install everything again. Check if 	your problem is the one discussed in this [StackOverflow 	thread](http://stackoverflow.com/questions/20325473/error-installing-python-image-library-using-pip-on-mac-os-x-10-9)
 	and then try again to install ``pil``.
 
 ### 3. Configuring Database
