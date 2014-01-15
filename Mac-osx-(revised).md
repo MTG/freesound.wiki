@@ -1,5 +1,7 @@
 ## Freesound Installation Guide for Mac OSX
 
+## Freesound Installation Guide for Mac OSX
+
 ### 1. Getting the source code
 
 - Clone repository from GitHub.
@@ -116,7 +118,7 @@
 	python manage.py runserver
 	```
 	
-### 5. Creating your admin user
+### 5. Creating an admin user locally (optional)
 
 1. Open django shell plus.
 
@@ -135,11 +137,6 @@
 	**	If you found your username already then you can skip the rest of this 	step.**
 
 	If you don't have a username in the SQL dump, then you will need to create one. 	You will need to do this at the website and not the console. To register you 	will to **replace** these two variables at the ``local_settings.py`` file:
-
-	```
-	RECAPTCHA_PRIVATE_KEY = ''
-	RECAPTCHA_PUBLIC_KEY = ''
-	```
 	
 	You will then need to run an command line utility that will server as a fake smtp server to get the email confirmation link in the console.
 	
@@ -147,6 +144,8 @@
 	cd _docs/utilities
 	./fake_smtp
 	```
+	
+	*You might need to ask a freesound developer for the repatcha keys in order to register a user locally.*
 	
 	Now, you can go to your local Freesound website and register. You should receive the email confirmation link in the ``./fake_smtp`` output and change the address to your local address leaving the last part of the address, which is the confirmation link.
 	
@@ -170,7 +169,7 @@
 
 1. Download Solr version 4.5.1 from the [offical website](http://archive.apache.org/dist/lucene/solr/4.5.1/).
 
-2. Create another project folder.
+2. Create another project folder. (*this is just a suggestion*, you can use your own folder structure naturally)
 
 	```
 	mkdir freesound
@@ -180,7 +179,7 @@
 
 3. Extract Solr to the top level ``freesound`` folder.
 
-	The folder structure should look like this:
+	The folder structure should look like this: (*suggestion again*)
 	
 	```
 	freesound
