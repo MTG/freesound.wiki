@@ -37,4 +37,4 @@
 * ffmpeg SVN-r25838. LGPL2.1 with non-free exceptions. www.ffmpeg.org
 * memcached 1.4 (c) 2003 Danga Interactive Inc. BSD "3-clause". www.memcached.org
 * Sphinx 1.0.7 (c) 2007-2011 Sphinx team. BSD "2-clause". www.sphinx-doc.org
-* Freesound also uses other proprietary software of the MTG for audio analysis and similarity search functionalities. Nevertheless Freesound can still run without this software and functionalities.
+* Essentia (c) 2006-2013  Music Technology Group - Universitat Pompeu Fabra. GNU AGPL 3. http://essentia.upf.edu
