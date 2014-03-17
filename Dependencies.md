@@ -20,7 +20,8 @@
 * django-debug-toolbar 0.9.4 (c) Rob Hudson and individual contributors. BSD "3-clause".  https://github.com/django-debug-toolbar/django-debug-toolbar
 * gunicorn 0.13.4 (c) 2009-2012 Benoît Chesneau and Paul J. Davis. MIT License. http://gunicorn.org
 * akismet 0.2.0 (c) 2003-2008 Michael Foord and Nicola Larosa. BSD License. http://www.voidspace.org.uk/python/modules.shtml#akismet
-
+* django-oauth2-provider 0.2.6 (c) 2012 Caffeinehit Ltd. MIT License. https://github.com/caffeinehit/django-oauth2-provider
+* djangorestframework 2.3.8 (c) 2011-2014, Tom Christie All rights reserved. BSD. http://www.django-rest-framework.org
 
 ### Javascript dependencies
 * jquery 1.5.2 (c) 2012 The jQuery Foundation. MIT ("Expat") or GPL2. www.jquery.com
