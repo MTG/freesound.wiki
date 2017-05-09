@@ -13,6 +13,7 @@ After doing all the changes follow this list as a guideline to check if things a
 - create new post on forum 
 - search post on forum
 - send message to user 
+- check that cross-site embeds work
 - ...
 
 After doing all the changes check if there is a database upgrade, and if so, list it in the PR that it has to be done.
