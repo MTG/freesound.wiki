@@ -1,6 +1,18 @@
-For doing a migration to a newer version on Django the first step would be to go over the release notes and for each change check if affects freesound.
+## Preparation
 
-From django 1.11 warnings are disabled so you have to run tests with `python -Wd ` to see the warnings.
+- Make sure that there are no outstanding deprecation warnings for the version of django that we are upgrading to.
+
+      python -Wd manage.py test
+
+Check for warnings of the form `RemovedInDjango110Warning` (TODO: Make tests fail if a warning occurs)
+
+- Check each item in the Django release notes to see if it affects code in Freesound. In the final pull request, list each item and if affects us, and a link to the commit if a change was made.
+
+## Upgrade
+
+If the upgrade requires a database migration for django models, indicate this in the pull request. Include an estimate of the time required to perform this migration by first running the migration on fs-test
+
+## Validation
 
 After doing all the changes follow this list as a guideline to check if things are working fine:
 
@@ -16,4 +28,12 @@ After doing all the changes follow this list as a guideline to check if things a
 - check that cross-site embeds work
 - ...
 
-After doing all the changes check if there is a database upgrade, and if so, list it in the PR that it has to be done.
+- Check that CORS headers are working, by using a javascript app 
+
+## Testing
+
+Deploy on test.freesound.org
+
+## Release
+
+Release
