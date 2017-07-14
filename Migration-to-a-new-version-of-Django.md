@@ -8,6 +8,8 @@ Check for warnings of the form `RemovedInDjango110Warning` (TODO: Make tests fai
 
 - Check each item in the Django release notes to see if it affects code in Freesound. In the final pull request, list each item and if affects us, and a link to the commit if a change was made.
 
+- For the 'remember password' form we had copied django code and modified it to accept an email or a username, changes in django code could break this part. Check if there are changes that could imply a modification on this form.
+
 ## Upgrade
 
 If the upgrade requires a database migration for django models, indicate this in the pull request. Include an estimate of the time required to perform this migration by first running the migration on fs-test
@@ -28,7 +30,7 @@ After doing all the changes follow this list as a guideline to check if things a
 - check that cross-site embeds work
 - ...
 
-- Check that CORS headers are working, by using a javascript app 
+- Check that CORS headers are working, by using a javascript app
 
 ## Testing
 
