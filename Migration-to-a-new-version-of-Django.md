@@ -10,7 +10,7 @@ Check for warnings of the form `RemovedInDjango110Warning` (TODO: Make tests fai
 
 - For the 'remember password' form we had copied django code and modified it to accept an email or a username, changes in django code could break this part. Check if there are changes that could imply a modification on this form.
 
-- Check that `django.contrib.auth.forms.PasswordResetForm` method's code has not changed and if it has changed see how this should be ported to our custom version of the form in `accounts.forms.FsPasswordResetForm`.
+- Check if `django.contrib.auth.forms.PasswordResetForm` method's code has changed with respect to the previous version. If it has changed see how this should be ported to our custom version of the form in `accounts.forms.FsPasswordResetForm`.
 
 ## Upgrade
 
