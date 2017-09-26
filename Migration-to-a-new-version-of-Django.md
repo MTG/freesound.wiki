@@ -10,6 +10,8 @@ Check for warnings of the form `RemovedInDjango110Warning` (TODO: Make tests fai
 
 - For the 'remember password' form we had copied django code and modified it to accept an email or a username, changes in django code could break this part. Check if there are changes that could imply a modification on this form.
 
+- Check that `django.contrib.auth.forms.PasswordResetForm` method's code has not changed and if it has changed see how this should be ported to our custom version of the form in `accounts.forms.FsPasswordResetForm`.
+
 ## Upgrade
 
 If the upgrade requires a database migration for django models, indicate this in the pull request. Include an estimate of the time required to perform this migration by first running the migration on fs-test
