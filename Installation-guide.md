@@ -1,6 +1,3 @@
-* [[Linux]]
-* [[Mac OSX]]
 * [[Mac OSX (revised)]]
 * [[Dependencies]]
-* [[Working with virtualenv]]
 * [[About flash uploads when working locally]]
