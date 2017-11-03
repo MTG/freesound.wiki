@@ -1,5 +1,3 @@
-# Working with static files
-
 Ensure you have node.js and `npm` installed before proceeding.
 Run:
 
