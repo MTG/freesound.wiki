@@ -6,7 +6,7 @@ Run:
 on the root folder to automatically install all the remaining
 dependencies.
 
-## Development
+### Development
 Run:
 
     npm run dev
@@ -21,7 +21,7 @@ parameter. By default, `USE_JS_DEVELOPMENT_SERVER` will be set to `True`
 when running the Django application in `DEBUG` mode.
 
 
-## Production
+### Production
 Run:
 
     npm run deploy
