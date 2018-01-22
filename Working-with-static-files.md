@@ -6,6 +6,16 @@ Run:
 on the root folder to automatically install all the remaining
 dependencies.
 
+Run:
+
+    npm run styleguide
+
+and open `http://localhost:6060/` to see the style guide and further instructions about how to work with static files.
+
+
+**NOTE:** the remaining contents of this wiki page are potentially outdated. We're still leaving them here until we get final instructions about how to work with static files.
+
+
 ### Development
 Run:
 
