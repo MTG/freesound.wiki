@@ -165,12 +165,52 @@ Verify by starting server, logging into web and accessing `localhost:8000/admin`
 
 ## Solr
 
+Solr is the search engine that is responsible for search of the sounds and forum by text. 
+
+### Download
+Go to one level higher from your git root, download and unpack `solr`:
+```
+wget http://archive.apache.org/dist/lucene/solr/4.5.1/solr-4.5.1.tgz
+tar xvf solr-4.5.1.tgz
+rm solr-4.5.1.tgz
+```
+
+### Configuration
+```
+cp -r solr-4.5.1/example solr-4.5.1/freesound  # create freesound directory
+cp -r freesound/utils/search/solr4.5.1/solr.home/* solr-4.5.1/freesound/solr  # copy configurations
+cp freesound/utils/search/solr4.5.1/jts-1.8.jar solr-4.5.1/freesound/solr-webapp/webapp/WEB-INF/lib/  # copy extension
+```
+
+For Debian/Ubuntu create a default data directory and make it accessible:
+```
+sudo mkdir /var/lib/solr  # create directory for data and indices
+sudo chown $USER:$USER /var/lib/solr  # change permission
+```
+
+For Mac you can create a data directory somewhere else (e.g. `solr-4.5.1/freesound/data`), but make sure to replace all occurences of `/var/lib/solr` with a new path in following config files:
+- `solr-4.5.1/freesound/solr/forum/conf/solrconfig.xml`
+- `solr-4.5.1/freesound/solr/fs2/conf/solrconfig.xml`
+
+### Running
+Start `solr` with
+```
+java -jar solr-4.5.1/freesound/start.jar
+```
+
+Check if you can access web interface at `localhost:8983/solr`. 
+
+Perform initial indexing:
+```
+python manage.py reindex_solr
+python manage.py reindex_solr_forum
+```
+
+## Gaia / similarity
+
 TODO
 
 ## Processing (gearman)
 
 TODO
 
-## Gaia / similarity
-
-TODO
