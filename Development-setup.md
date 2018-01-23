@@ -208,7 +208,12 @@ python manage.py reindex_solr_forum
 
 ## Gaia / similarity
 
-TODO
+Gaia is responsible for sound similarity computation. Clone and install it from [its repository](https://github.com/MTG/gaia).
+
+### Settings
+
+- index location
+- log settings 
 
 ## Processing (gearman)
 
