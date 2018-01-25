@@ -1,13 +1,13 @@
 # Freesound Development Setup for Mac OSX / Ubuntu
 
-NOTE: there is a [Windows subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10), however it has limited capabilities and has not been tested yet. 
+*NOTE: there is a [Windows subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10), however it has limited capabilities and has not been tested yet.*
 
 ## Getting the source code
 
 Use [Git](https://git-scm.com/) to download the source code. For Mac you might already have it if you are using Xcode, otherwise you should download the most recent version from [here](https://git-scm.com/download/mac). For Linux there are distro-specific instructions [here](https://git-scm.com/download/linux).
 
 To clone repository from GitHub run following command in directory of your choice:
-
+*NOTE: if you are going to install other modules like Solr and Gaia, we recommend to clone inside of new directory (e.g. `freesound-project`)*
 ```
 git clone git@github.com:MTG/freesound.git
 ```
@@ -51,6 +51,8 @@ source .env/bin/activate  # run deactivate to exit
 ```
 
 ### Dependencies
+On Debian/Ubuntu it is recommended to first install `libyaml-dev` for python package `pyyaml`.
+
 ```
 pip install -r requirements.txt
 ```
@@ -152,6 +154,7 @@ Finally you should be able to run server:
 ```
 python manage.py runserver
 ```
+
 ### Creating an admin user (optional)
 Open django shell
 ```
@@ -168,7 +171,7 @@ Verify by starting server, logging into web and accessing `localhost:8000/admin`
 Solr is the search engine that is responsible for search of the sounds and forum by text. 
 
 ### Download
-Go to one level higher from your git root, download and unpack `solr`:
+Go to one level higher from your git root (`freesound-project`), download and unpack `solr`:
 ```
 wget http://archive.apache.org/dist/lucene/solr/4.5.1/solr-4.5.1.tgz
 tar xvf solr-4.5.1.tgz
@@ -206,16 +209,44 @@ python manage.py reindex_solr
 python manage.py reindex_solr_forum
 ```
 
-## Gaia / similarity
+## Similarity server 
 
-Gaia is responsible for sound similarity computation. Clone and install it from [its repository](https://github.com/MTG/gaia).
+### Gaia
 
-### Settings
+Gaia is responsible for sound similarity computation. Clone and install it from [its repository](https://github.com/MTG/gaia). The instructions are in README.
 
-- index location
-- log settings 
+### Configuration
+
+In the `similarity/similarity_settings.py`:
+- Change `INDEX_DIR` to `path/to/freesound-project/freesound-similarity`
+- Change `LOG_TO_STDOUT` to `True`
+- Change `LOG_TO_GREYLOG` to `False`
+
+Create separate virtual environment for similarity server and install dependencies.
+```
+cd freesound  # go to git root
+virtualenv venv_similarity --system-site-packages  # we need access to Gaia
+pip install -r requirements_similarity.txt
+```
+
+### Running
+```
+python similarity/similarity_server.py
+```
+
+Check `localhost:8008/similarity`
+
+### Populating it with data
+
+Extract the `freesound-data` dump that you have received from dev into the same level as freesound git root (in `freesound-project`). Freesound server should then find it automatically.
+
+Make sure similarity server is running and execute the django command from the freesound virtual environment:
+```
+python manage.py similarity_update --force --limit 1000000  # make sure that the limit is larger than number of sounds
+```
+
+*TODO*
 
 ## Processing (gearman)
 
-TODO
-
+*TODO*
