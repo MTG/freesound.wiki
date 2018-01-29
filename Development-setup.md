@@ -166,6 +166,14 @@ u = User.objects.create_superuser('admin', 'admin@example.com', '<password>')
 ```
 Verify by starting server, logging into web and accessing `localhost:8000/admin`
 
+### Changing site url (optional)
+This change is QoL that will render some links (e.g. in API UI) to refer to your local dev machine instead of `freesound.org`. Run following commands in the django shell:
+```
+s = Site.objects.first()
+s.domain = s.name = 'localhost:8000'
+s.save()
+```
+
 ## Solr
 
 Solr is the search engine that is responsible for search of the sounds and forum by text. 
@@ -238,6 +246,7 @@ Check `localhost:8008/similarity`
 
 ### Populating it with data
 
+#### From scrath
 Extract the `freesound-data` dump that you have received from dev into the same level as freesound git root (in `freesound-project`). Freesound server should then find it automatically.
 
 Make sure similarity server is running and execute the django command from the freesound virtual environment:
@@ -245,7 +254,8 @@ Make sure similarity server is running and execute the django command from the f
 python manage.py similarity_update --force --limit 1000000  # make sure that the limit is larger than number of sounds
 ```
 
-*TODO*
+#### From existing index:
+Extract and put the `fs_index.db` into `freesound-similarity` folder so it can be picked up by similarity server.
 
 ## Processing (gearman)
 
