@@ -37,6 +37,3 @@ Example:
 ```
 python wav2png.py -c FreesoundBeastWhoosh /path/to/audiofile.wav -w 900 -h 301
 ```
-
-
-
