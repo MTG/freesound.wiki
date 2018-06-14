@@ -1,5 +1,3 @@
-# Using `wav2png` to generate waveform and spectrogram images
-
 Freesound generates the **waveform** and **spectrogram** images used in the sound players with code found in the `utils.audioprocessing` module. In particular it uses the function `utils.audioprocessing.processing.create_wave_images`. However, we added a wrapper to this function that can be used independently of the rest of Freesound code as a command-line utility for generating spectrogram and waveform images given an audio file. The input must be uncompressed PCM audio (as supported by [`scikits.audiolab`](https://cournape.github.io/audiolab/index.html) class). The wrapper can be found in `utils/audioprocessing/wav2png.py`.
 
 ## Installing and running `wav2png`
