@@ -13,5 +13,5 @@ which randomly removes most of the users and their associated data
 4. Fix summary counts in the database (number of sounds, comments, downloads, etc)
 
         python manage.py report_count_statuses
-5. Anonymise personal information in the database. Use the script `db_anonymize` from
+5. Anonymise personal information in the database. Use the SQL script [`db_anonymize`](https://github.com/MTG/freesound-scripts/tree/master/db_anonymize) from
    the `freesound-scripts` repository
