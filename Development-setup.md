@@ -90,9 +90,18 @@ GRANT ALL ON DATABASE freesound TO freesoundpg;  # grant permissions
 \q  # quit
 ```
 
-Import data into `freesound` DB from SQL dump that you should get from the dev (e.g. `dump.sql`):
+### Import data
+
+If you received a SQL dump (e.g. `dump.sql`) from a developer, you should import it into the `freesound` database:
+
 ```
 psql freesound < dump.sql
+```
+
+If you do **not** have access to a SQL dump, you can generate the database using the following command:
+
+```
+python manage.py migrate
 ```
 
 For Debian/Ubuntu make sure that your system user can access `freesound` postgres.
@@ -260,3 +269,16 @@ Extract and put the `fs_index.db` into `freesound-similarity` folder so it can b
 ## Processing (gearman)
 
 *TODO*
+
+
+## Installation on Windows
+
+The above guide was successfully used up to the point of hosting the freesound website (so far without Solr working) on a Windows 10 machine, to the knowledge of the tester without the use of the *Windows subsystem for Linux* and although cygwin and git bash were installed on the testing machine, they are probably not needed.
+
+1. Install Python2.7* and PIP, this guide might help: https://github.com/BurntSushi/nfldb/wiki/Python-&-pip-Windows-installation.
+
+2. Continue the above guide from the `pip install -r requirements.txt` step. This will automatically direct you to the download website of *Visual C++ Compiler for Python 2.7*, which you need to install.
+
+3. You might need to comment out `    'dsn': 'DSN_PROVIDED_BY_SENTRY',` in `RAVEN_CONFIG`.
+
+*Note: Python 2.7 will deprecate 2020. Watch https://pythonclock.org/ and https://github.com/MTG/freesound/issues/1083
