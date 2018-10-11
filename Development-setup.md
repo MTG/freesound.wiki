@@ -275,7 +275,7 @@ Extract and put the `fs_index.db` into `freesound-similarity` folder so it can b
 
 The above guide was successfully used up to the point of hosting the freesound website (so far without Solr working) on a Windows 10 machine, to the knowledge of the tester without the use of the *Windows subsystem for Linux* and although cygwin and git bash were installed on the testing machine, they are probably not needed.
 
-1. Install Python2.7* and PIP, this guide might help: https://github.com/BurntSushi/nfldb/wiki/Python-&-pip-Windows-installation.
+1. Install Python2.7* and PIP, this guide might help: https://github.com/BurntSushi/nfldb/wiki/Python-&-pip-Windows-installation. If you have Python 2 and 3 installed, you might need to rename the `python.exe` of Python 3 to `python3.exe`.
 
 2. Continue the above guide from the `pip install -r requirements.txt` step. This will automatically direct you to the download website of *Visual C++ Compiler for Python 2.7*, which you need to install.
 
