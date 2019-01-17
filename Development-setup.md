@@ -116,6 +116,13 @@ Then add mapping to `/etc/postgresql/X.X/main/pg_hba.conf`
 # TYPE  DATABASE        USER            ADDRESS                 METHOD
 local   all             all                                     peer map=local_map
 ```
+
+As an alternative, you can also enable all users to connect to all databases:
+```
+# TYPE  DATABASE        USER            ADDRESS                 METHOD
+local	  all		      all					          trust
+```
+
 Reload postgres to apply changes:
 ```
 sudo systemctl reload postgresql 
