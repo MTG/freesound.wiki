@@ -8,17 +8,16 @@ npm install
 npm run build
 
 # place files in correct colation
-python manage.py collectstatic
+python manage.py collectstatic --noinput
 ```
 
 To simplify, you can run the following command which includes last two steps:
 
 ```
-npm run build && python manage.py collectstatic
+npm run build && python manage.py collectstatic --noinput
 ```
 
 
 NOTE: BW frontend uses a static files storage which will automatically add hashes to static files filenames and change paths accordingly in templates.
 
 NOTE2: To load Freesound with BW forntend activated, you need to set a request parameter as follows: `http..../?fend=bw`. To go back to the previous frontend, use `http..../?fend=ng`.
-
