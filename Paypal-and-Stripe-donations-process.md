@@ -21,7 +21,7 @@ We have a single form with two buttons for Paypal and Stripe donations. These ar
 
 ### Paypal
 
-  1. When the user submits the form a request is done using ajax to the url: 'donate' and the server returns the information required to make the redirect to paypal:
+  1. When the user submits the form a request is done using ajax to the url: 'donation-session-paypal' and the server returns the information required to make the redirect to paypal:
 
     Paypal Donation:
      ___________       Donation form      ___________ 
@@ -30,7 +30,7 @@ We have a single form with two buttons for Paypal and Stripe donations. These ar
     |___________|   encoded information  |___________|
 
   2. The user is redirected to paypal
-  3. The user completes the donation and is redirected to freesound
+  3. The user completes the donation (and is not redirected to freesound)
   4. After some time Paypal calls the url 'donation-complete-paypal' with the information of the donation
 
 
