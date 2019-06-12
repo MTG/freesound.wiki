@@ -16,7 +16,7 @@ We have a single form with two buttons for Paypal and Stripe donations. These ar
     |___________|    session id    |___________|      session id     |________|
 
   3. Then the user is redirected to Stripe with the given session id 
-  4. After the user completes the donation in Stripe is redirected to the url 'donation-success-stripe'
+  4. After the user completes the donation in Stripe is redirected to the url 'donation-success'
   5. After some time Stripe calls the url 'donation-complete-stripe' with the information of the donation
 
 ### Paypal
