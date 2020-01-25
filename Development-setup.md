@@ -262,7 +262,7 @@ Check `localhost:8008/similarity`
 
 ### Populating it with data
 
-#### From scratch
+#### From scratch:
 Extract the `freesound-data` dump that you have received from dev into the same level as freesound git root (in `freesound-project`). Freesound server should then find it automatically.
 
 Make sure similarity server is running and execute the django command from the freesound virtual environment:
