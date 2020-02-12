@@ -1,5 +1,7 @@
 ## Freesound Installation Guide for Mac OSX
 
+[This page is outdated. With newer Docker configuration none of this applies anymore. Please check repository README for instructions about how to set up Freesound for local development]
+
 ### 1. Getting the source code
 
 - Clone repository from GitHub.
