@@ -2,3 +2,4 @@
 * [[ Migration to a new version of Django ]]
 * [[ Creating a small, anonymised database for development (admins only) ]]
 * [[ Using wav2png to generate waveform and spectrogram images ]]
+* [[ Paypal and Stripe donations process ]]
