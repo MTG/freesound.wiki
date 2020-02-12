@@ -1,4 +1,3 @@
-* [[ Installation guide (OSX, outdated) ]]
 * [[ Working with static files (Beast Whoosh front end) ]]
 * [[ Migration to a new version of Django ]]
 * [[ Creating a small, anonymised database for development (admins only) ]]
